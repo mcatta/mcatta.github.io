@@ -1,71 +1,254 @@
-<!DOCTYPE HTML>
-<!--
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>About Me - Marco Cattaneo</title>
-		<meta name="description" content="Marco Cattaneo — Android Engineer &amp; Technical Writer passionate about mobile development and new technologies." />
-		<link rel="canonical" href="https://mcatta.dev/" />
-		<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marco Cattaneo — Android Engineer &amp; Technical Writer</title>
+    <meta
+      name="description"
+      content="Marco Cattaneo — Android Engineer &amp; Technical Writer passionate about mobile development and new technologies."
+    />
+    <meta name="theme-color" content="#f8f7f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#11181d" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://mcatta.dev/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
-		<!-- Open Graph / Social -->
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content="https://mcatta.dev/" />
-		<meta property="og:title" content="Marco Cattaneo — Android Engineer &amp; Technical Writer" />
-		<meta property="og:description" content="Android Engineer &amp; Technical Writer. I love mobile development and new technologies." />
-		<meta property="og:image" content="https://mcatta.dev/images/banner.jpg" />
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="Marco Cattaneo — Android Engineer &amp; Technical Writer" />
-		<meta name="twitter:description" content="Android Engineer &amp; Technical Writer. I love mobile development and new technologies." />
-		<meta name="twitter:image" content="https://mcatta.dev/images/banner.jpg" />
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mcatta.dev/" />
+    <meta property="og:title" content="Marco Cattaneo — Android Engineer &amp; Technical Writer" />
+    <meta
+      property="og:description"
+      content="Android Engineer &amp; Technical Writer. I love mobile development and new technologies."
+    />
+    <meta property="og:image" content="https://mcatta.dev/images/banner.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Marco Cattaneo — Android Engineer &amp; Technical Writer" />
+    <meta
+      name="twitter:description"
+      content="Android Engineer &amp; Technical Writer. I love mobile development and new technologies."
+    />
+    <meta name="twitter:image" content="https://mcatta.dev/images/banner.jpg" />
 
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="divided">
+    <!-- Apply saved theme before first paint to prevent flash -->
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('mcatta-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch {}
+      })();
+    </script>
 
-				<!-- Banner -->
-					<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
-						<div class="content">
-							<h1>Marco Cattaneo</h1>
-							<p class="major">Android Engineer &amp; Technical Writer. I love mobile development and new technologies.</p>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-							<blockquote>Scared? Good. We don't grow when we stay inside our comfort zone.</blockquote>
+    <div class="page">
+      <header class="site-header reveal reveal-1">
+        <a class="site-mark" href="https://mcatta.dev" id="brand-home">
+          <span class="site-mark-monogram" aria-hidden="true">MC</span>
+          <span>mcatta.dev</span>
+        </a>
 
-							<ul class="icons">
-								<li><a href="https://github.com/mcatta" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href="https://marco-cattaneo.medium.com" target="_blank" rel="noopener noreferrer" aria-label="Medium" class="icon brands fa-medium"><span class="label">Medium</span></a></li>
-								<li><a href="https://twitter.com/marco_cattaneo" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="https://www.instagram.com/marcocatta" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="https://www.linkedin.com/in/marcocattaneo1" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							</ul>
-							<footer style="text-align: right; font-size: 0.8rem;">
-								<p>Design by: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a> <i class="icon fa-heart" aria-hidden="true"></i></p>
-							</footer>
-						</div>
-						<div class="image">
-							<img src="images/banner.jpg" alt="" />
-						</div>
-					</section>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          aria-pressed="false"
+        >
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+      </header>
 
-			</div>
+      <main class="hero" id="main-content">
+        <p class="kicker reveal reveal-2">About Me</p>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+        <h1 class="hero-title reveal reveal-2">Marco Cattaneo</h1>
 
-	</body>
+        <p class="hero-bio reveal reveal-3">
+          Android Engineer &amp; Technical Writer. I love mobile development and new technologies.
+        </p>
+
+        <blockquote class="hero-quote reveal reveal-4">
+          <p>Scared? Good. We don't grow when we stay inside our comfort zone.</p>
+        </blockquote>
+
+        <nav class="social-nav reveal reveal-5" aria-label="Social links">
+          <p class="social-heading">Elsewhere</p>
+          <ul class="social-list">
+            <li>
+              <a
+                id="link-github"
+                class="social-link"
+                href="https://github.com/mcatta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+                <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                id="link-medium"
+                class="social-link"
+                href="https://marco-cattaneo.medium.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12Zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42Zm2.94 0c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75c.66 0 1.19 2.58 1.19 5.75Z"
+                  />
+                </svg>
+                <span>Medium</span>
+                <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                id="link-twitter"
+                class="social-link"
+                href="https://twitter.com/marco_cattaneo"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+                <span>Twitter</span>
+                <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                id="link-instagram"
+                class="social-link"
+                href="https://www.instagram.com/marcocatta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <span>Instagram</span>
+                <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                id="link-linkedin"
+                class="social-link"
+                href="https://www.linkedin.com/in/marcocattaneo1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                  />
+                </svg>
+                <span>LinkedIn</span>
+                <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </main>
+
+      <footer class="site-footer reveal reveal-5">
+        <div class="site-footer-inner">
+          <p>&copy; Marco Cattaneo</p>
+          <p class="footer-domain">mcatta.dev</p>
+        </div>
+      </footer>
+
+      <aside class="visual-column" aria-hidden="true">
+        <div class="artwork-frame" id="artwork-frame">
+          <img
+            class="artwork-image"
+            src="images/banner.jpg"
+            alt=""
+            width="1440"
+            height="900"
+            fetchpriority="high"
+          />
+        </div>
+      </aside>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
 </html>
