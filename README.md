@@ -1,1 +1,1 @@
-### About me Page reachable at [www.mcatta.dev](https://www.mcatta.dev)
+### About Me page reachable at [mcatta.dev](https://mcatta.dev)
